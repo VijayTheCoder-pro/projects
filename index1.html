@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Surendra Bhati | Professional Painter</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <!-- <link rel="stylesheet" href="style1.css"> -->
+     <style>
+        /* ===== GLOBAL ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #121212, #1a1a1a);
+    color: #eaeaea;
+}
+
+/* ===== HERO ===== */
+.hero {
+    height: 100vh;
+    background:
+        linear-gradient(135deg, rgba(255,94,0,0.35), rgba(0,168,255,0.35)),
+        url("https://images.unsplash.com/photo-1581091215367-59ab6c6b5b33")
+        center/cover no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.hero .overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(0,0,0,0.4),
+        rgba(0,0,0,0.85)
+    );
+}
+
+.hero h1 {
+    font-size: 3.6rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #ffb347, #ff5e00, #00c6ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    color: #ffd369;
+    font-size: 1.2rem;
+}
+
+/* ===== GLOW BUTTON ===== */
+.btn-glow {
+    background: linear-gradient(135deg, #ff5e00, #ffb347);
+    color: #000;
+    padding: 14px 42px;
+    border-radius: 50px;
+    font-weight: 600;
+    box-shadow: 0 0 25px rgba(255,94,0,0.6);
+    transition: 0.4s;
+}
+
+.btn-glow:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 40px rgba(255,179,71,0.9);
+}
+
+/* ===== HEADINGS ===== */
+h2 {
+    font-weight: 700;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #ffb347, #00c6ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ===== ABOUT IMAGE ===== */
+.painter-img {
+    border-radius: 20px;
+    border: 4px solid rgba(255,179,71,0.4);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    transition: all 0.4s ease;
+}
+
+.painter-img:hover {
+    transform: scale(1.06) rotate(-1deg);
+    box-shadow: 0 0 35px rgba(0,198,255,0.8);
+}
+
+/* ===== SERVICES ===== */
+.services {
+    background: linear-gradient(180deg, #1b1b1b, #121212);
+}
+
+.service-box {
+    background:
+        linear-gradient(145deg, #222, #111);
+    padding: 35px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.7);
+    transition: 0.4s;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        120deg,
+        rgba(255,179,71,0.15),
+        rgba(0,198,255,0.15)
+    );
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.service-box h5 {
+    margin-top: 15px;
+    color: #ffd369;
+}
+
+.service-box:hover::before {
+    opacity: 1;
+}
+
+.service-box:hover {
+    transform: translateY(-14px);
+    box-shadow: 0 0 30px rgba(0,198,255,0.5);
+}
+
+/* ===== GALLERY ===== */
+.gallery-img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 3px solid rgba(255,179,71,0.25);
+    transition: all 0.4s ease;
+}
+
+.gallery-img:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 35px rgba(255,94,0,0.7);
+}
+
+/* ===== CONTACT ===== */
+.contact {
+    background:
+        linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+.phone {
+    font-size: 1.4rem;
+    color: #ffb347;
+}
+
+/* ===== WHATSAPP ===== */
+.btn-whatsapp {
+    background: linear-gradient(135deg, #25d366, #00ff9c);
+    color: #524848;
+    padding: 14px 38px;
+    border-radius: 50px;
+    font-weight: 600;
+    box-shadow: 0 0 25px rgba(37,211,102,0.6);
+    transition: 0.4s;
+}
+
+.btn-whatsapp:hover {
+    box-shadow: 0 0 40px rgba(0,255,156,0.9);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: linear-gradient(90deg, #111, #1a1a1a);
+    color: #aaa;
+    letter-spacing: 1px;
+}
+::selection{
+    color: rgb(87, 240, 87);
+    background-color: BLACK;
+}
+
+     </style>
+
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero text-center text-white">
+    <div class="overlay"></div>
+    <div class="container position-relative">
+        <h1 class="fw-bold" data-aos="fade-down">Surendra Bhati</h1>
+        <p class="lead" data-aos="fade-up">
+            Professional Painter • Putty Expert • Wall Designer
+        </p>
+        <a href="tel:8530880344" class="btn btn-glow mt-4">
+            📞 Call Now
+        </a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="container py-5">
+    <div class="row align-items-center">
+        <div class="col-md-6" data-aos="fade-right">
+            <h2>About Me</h2>
+            <p>
+                I am a professional painter with <b>6+ years of experience</b>.
+                Completed <b>80+ quality projects</b> including houses, shops,
+                putty work and premium wall designs.
+            </p>
+            <p class="address">
+                📍 Shivpara Street 4, Raiya Road,<br>
+                Rajkot, Gujarat – 360007
+            </p>
+        </div>
+        <div class="col-md-6 text-center" data-aos="zoom-in">
+            <img src="s1.png"
+                 class="img-fluid painter-img"
+                 alt="Surendra Bhati Painter">
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services py-5">
+    <div class="container">
+        <h2 class="text-center mb-5" data-aos="fade-up">Services</h2>
+        <div class="row g-4">
+            <div class="col-md-4" data-aos="fade-up">
+                <div class="service-box">
+                    🎨
+                    <h5>House Painting</h5>
+                    <p>Interior & exterior painting with smooth premium finish.</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-box">
+                    🧱
+                    <h5>Putty Work</h5>
+                    <p>Strong base and smooth wall finishing for long life.</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-box">
+                    ✨
+                    <h5>Design Walls</h5>
+                    <p>Modern designer walls with creative textures.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="container py-5">
+    <h2 class="text-center mb-4" data-aos="fade-up">My Work</h2>
+    <div class="row g-4">
+        <div class="col-md-4"  data-aos="zoom-in">
+            <img  src="p2.jpg"
+                 class="img-fluid gallery-img">
+        </div>
+        <div class="col-md-4" data-aos="zoom-in">
+            <img src="p3.jpg"
+                 class="img-fluid gallery-img">
+        </div>
+        <div class="col-md-4" data-aos="zoom-in">
+            <img  src="p4.jpg"
+                 class="img-fluid gallery-img">
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact text-center py-5">
+    <div class="container" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p class="phone">📞 8511717127</p>
+        <a href="https://wa.me/918511717127" class="btn btn-whatsapp">
+            💬 WhatsApp Now
+        </a>
+    </div>
+</section>
+
+<footer class="text-center py-3">
+    Website Designed by Vijay Maniya
+    <BR>
+        all rights are reserved
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({ once: true });</script>
+
+</body>
+</html>
